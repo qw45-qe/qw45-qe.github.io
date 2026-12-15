@@ -18,7 +18,7 @@
 
 ## 页面内容
 
-- 首屏：求职方向、5 个真实项目、2 个自动冒烟测试、1 个 Windows 可执行版和 10 波联机原型。
+- 首屏：求职方向、5 个真实项目、2 个自动冒烟测试、4 个项目源码包和 10 波联机原型。
 - `Selected Works`：5 个项目卡片，可按玩法筛选并打开项目详情，主图全部是实际游玩画面。
 - 项目详情：实际游玩截图、当前状态、个人贡献、验证方式、下载或仓库入口。
 - `Build Notes`：以《2D 联机射击》为例的战斗组件流程、联机边界与验证说明。
@@ -37,13 +37,14 @@
 
 ## 下载包
 
-- `https://github.com/qw45-qe/qw45-qe.github.io/releases/download/v1.0/2D-Coop-Shooter-Windows.exe`：原项目 Windows 导出包（GitHub Release）。
 - `downloads/source/2D联机射击-完整源码.zip`
 - `downloads/source/像素足球-源码.zip`
 - `downloads/source/土豆兄弟Like-源码.zip`
 - `downloads/source/FlappyBird-Cocos-源码.zip`
 
 源码包已排除 `.godot`、`.git` 等缓存目录。
+
+公开网页不托管 105MB 的 Windows 单文件 EXE，以避免超过 GitHub Pages/普通仓库的文件限制；投递页面直接提供完整源码包，本地目录中仍保留该 EXE 供线下面试演示。
 
 ## 已完成的校验
 
