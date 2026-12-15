@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="QW45-QE 的游戏开发实习作品集：5 个真实游戏项目、原工程实际游玩画面、可运行版本与源码说明。"
+    />
+    <title>QW45-QE · 游戏开发实习作品集</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">Q</span>
+        <span class="brand-copy">
+          <strong>QW45-QE</strong>
+          <small>GAME DEV PORTFOLIO</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="siteNav"
+        aria-label="打开导航"
+      >
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="#work">项目</a>
+        <a href="#process">做法</a>
+        <a href="#skills">能力</a>
+        <a class="nav-contact" href="#contact">联系我</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="heroTitle">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">PORTFOLIO 2026 / OPEN TO INTERNSHIP</p>
+            <h1 id="heroTitle">游戏开发实习生<br />作品集</h1>
+            <p class="hero-lead">
+              作品集只展示原工程的<strong>实机截图</strong>、源码包和可运行版本，不添加脱离原工程的演示小游戏。
+              这里呈现的是我实际做过的内容与真实运行状态。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">
+                查看实机项目
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+              </a>
+              <a class="btn btn-ghost-light" href="https://github.com/qw45-qe/qw45-qe.github.io/releases/download/v1.0/2D-Coop-Shooter-Windows.exe" download>
+                下载 Windows 原版
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12M7 10l5 5 5-5M5 21h14" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-target" aria-label="求职方向">
+            <span class="target-label">TARGET ROLE</span>
+            <strong>游戏策划 / 玩法程序 / QA 实习</strong>
+            <span>Godot · GDScript · Cocos · TypeScript</span>
+          </aside>
+        </div>
+
+        <div class="hero-proof" aria-label="作品集概览">
+          <div><strong>05</strong><span>游戏项目</span></div>
+          <div><strong>02</strong><span>自动冒烟测试</span></div>
+          <div><strong>01</strong><span>Windows 原版</span></div>
+          <div><strong>10</strong><span>波次联机原型</span></div>
+        </div>
+
+        <a class="scroll-cue" href="#work" aria-label="向下查看真实项目">
+          <span>SEE REAL PROJECTS</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </a>
+      </section>
+
+      <section class="work section-pad" id="work" aria-labelledby="workTitle">
+        <div class="section-wrap">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-index">01 / SELECTED WORKS</p>
+              <h2 id="workTitle">五个项目，<br />真实游玩画面。</h2>
+            </div>
+            <p>
+              每个项目都直接展示原工程实际游玩画面，并标明当前状态、我负责的部分和验证方式。
+              完整原型与教程二次开发分开呈现，让贡献边界一眼可见。
+            </p>
+          </div>
+
+          <div class="filter-row" role="group" aria-label="筛选项目">
+            <button class="filter-btn is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-btn" type="button" data-filter="shooter">射击</button>
+            <button class="filter-btn" type="button" data-filter="rpg">RPG</button>
+            <button class="filter-btn" type="button" data-filter="sports">体育</button>
+            <button class="filter-btn" type="button" data-filter="cocos">Cocos</button>
+          </div>
+
+          <div class="project-grid" id="projectGrid">
+            <article class="project-card project-card--featured project-card--wide" data-category="shooter">
+              <button class="project-media" type="button" data-project="coop" aria-label="查看 2D 联机射击项目详情">
+                <img src="assets/images/coop-play.png" alt="《2D 联机射击》实机战斗画面，玩家与 7 个敌人同场" />
+                <span class="media-index">01</span>
+                <span class="media-status status-passed">冒烟测试通过</span>
+              </button>
+              <div class="project-body">
+                <div class="project-meta"><span>波次生存 · 本地/局域网联机</span><span>2026.09</span></div>
+                <h3>2D 联机射击</h3>
+                <p>
+                  10 波协作生存射击。把输入、命中、血量、波次、界面与音效拆成可复用组件，
+                  并补齐房主/客户端、断线结算与胜利流程。
+                </p>
+                <div class="chip-row">
+                  <span>战斗组件</span><span>波次管理</span><span>RPC 同步</span><span>UI / 音效</span>
+                </div>
+                <div class="tag-row"><span>Godot 4.7</span><span>GDScript</span><span>18 个核心脚本</span></div>
+                <div class="project-actions">
+                  <button class="text-link" type="button" data-project="coop">
+                    项目拆解
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+                  </button>
+                  <a class="mini-primary-link" href="https://github.com/qw45-qe/qw45-qe.github.io/releases/download/v1.0/2D-Coop-Shooter-Windows.exe" download>下载原版 EXE</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured project-card--narrow" data-category="rpg">
+              <button class="project-media" type="button" data-project="rpg" aria-label="查看最后一碗汤项目详情">
+                <img src="assets/images/rpg-dialogue.png" alt="《最后一碗汤》序章实机对话画面" />
+                <span class="media-index">02</span>
+                <span class="media-status status-passed">自动测试通过</span>
+              </button>
+              <div class="project-body">
+                <div class="project-meta"><span>动作 RPG · 序章与小镇重构</span><span>2026.09</span></div>
+                <h3>最后一碗汤</h3>
+                <p>
+                  在 FSM、武器、投射物、敌人 AI、背包装备与对话商店的基础上，
+                  重构开场对话、小镇布局、区域入口与场景过渡，形成可运行版本。
+                </p>
+                <div class="chip-row">
+                  <span>有限状态机</span><span>武器系统</span><span>背包 / 商店</span><span>序章流程</span>
+                </div>
+                <div class="tag-row"><span>动作 RPG</span><span>事件总线</span><span>重构版</span></div>
+                <div class="project-actions">
+                  <button class="text-link" type="button" data-project="rpg">
+                    项目拆解
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+                  </button>
+                  <a class="mini-primary-link" href="https://github.com/qw45-qe/RPG" target="_blank" rel="noreferrer">查看 GitHub 工程</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="sports">
+              <button class="project-media project-media--pixel" type="button" data-project="soccer" aria-label="查看像素足球项目详情">
+                <img src="assets/images/soccer.png" alt="《像素足球》像素风球场与六名角色" />
+                <span class="media-index">03</span>
+                <span class="media-status status-secondary">教程二次开发</span>
+              </button>
+              <div class="project-body">
+                <div class="project-meta"><span>体育对抗 · 1P / 2P</span><span>2026.10</span></div>
+                <h3>像素足球</h3>
+                <p>
+                  在公开教程底架上继续开发：加入传球状态、球的高度/重力与落地速度计算，
+                  扩展凌空、头球、倒钩、胸停等动作，并补上控球方标识与跟随镜头。
+                </p>
+                <div class="chip-row"><span>传球状态</span><span>球的物理</span><span>多状态射门</span></div>
+                <div class="tag-row"><span>26 个脚本</span><span>约 607 行</span><span>Git 持续迭代</span></div>
+                <div class="project-actions">
+                  <button class="text-link" type="button" data-project="soccer">项目拆解</button>
+                  <a class="mini-primary-link" href="downloads/source/像素足球-源码.zip" download>下载源码包</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="shooter">
+              <button class="project-media" type="button" data-project="brotato" aria-label="查看土豆兄弟 Like 项目详情">
+                <img src="assets/images/brotato.png" alt="《土豆兄弟 Like》实际游玩画面，玩家、敌人、血条与波次 HUD" />
+                <span class="media-index">04</span>
+                <span class="media-status status-secondary">实机可运行</span>
+              </button>
+              <div class="project-body">
+                <div class="project-meta"><span>俯视角生存射击 · 构筑</span><span>2026.04—10</span></div>
+                <h3>土豆兄弟 Like</h3>
+                <p>
+                  围绕“割草 + 构筑”搭建循环：波次刷新、近战/远程武器基类、目标选择、暴击与击退、
+                  金币吸附、升级卡牌、商店及飘字特效。
+                </p>
+                <div class="chip-row"><span>武器工厂</span><span>波次导演</span><span>升级 / 商店</span></div>
+                <div class="tag-row"><span>45 个脚本</span><span>约 2,064 行</span><span>数据驱动</span></div>
+                <div class="project-actions">
+                  <button class="text-link" type="button" data-project="brotato">项目拆解</button>
+                  <a class="mini-link" href="downloads/source/土豆兄弟Like-源码.zip" download>源码包</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-card--full" data-category="cocos">
+              <button class="project-media project-media--pixel" type="button" data-project="flappy" aria-label="查看 Flappy Bird Cocos 项目详情">
+                <img src="assets/images/flappy.png" alt="Flappy Bird 在 Cocos Creator 运行时的实际游玩画面" />
+                <span class="media-index">05</span>
+                <span class="media-status status-cocos">实机运行</span>
+              </button>
+              <div class="project-body">
+                <div class="project-meta"><span>2D 街机 · Cocos Creator 3.8.8</span><span>2026.08</span></div>
+                <h3>Flappy Bird · Cocos</h3>
+                <p>
+                  独立编写 Bird 物理与输入、Pipe 移动销毁、随机管道生成、GameManager 三态切换、
+                  计分与本地最高分、结算界面、音频单例和循环视差背景。
+                </p>
+                <div class="chip-row"><span>三态切换</span><span>碰撞与计分</span><span>本地存档</span></div>
+                <div class="tag-row"><span>10 个 TS 文件</span><span>约 463 行</span><span>Cocos 3.8</span></div>
+                <div class="project-actions">
+                  <button class="text-link" type="button" data-project="flappy">项目拆解</button>
+                  <a class="mini-link" href="downloads/source/FlappyBird-Cocos-源码.zip" download>源码包</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="build-notes section-pad" id="process" aria-labelledby="processTitle">
+        <div class="section-wrap">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-index">02 / BUILD NOTES</p>
+              <h2 id="processTitle">不是功能堆叠，是可验证的闭环。</h2>
+            </div>
+            <p>
+              以《2D 联机射击》为例，我把一次攻击拆成可替换组件，把联机状态收敛到房主权威，
+              再用冒烟测试覆盖单人流程、伤害、波次、结算和音频池。
+            </p>
+          </div>
+
+          <div class="pipeline" aria-label="战斗组件流程">
+            <div class="pipeline-node"><span>01</span><strong>INPUT</strong><small>WASD / 鼠标</small></div>
+            <i></i>
+            <div class="pipeline-node"><span>02</span><strong>PLAYER</strong><small>移动 / 朝向</small></div>
+            <i></i>
+            <div class="pipeline-node"><span>03</span><strong>HITBOX</strong><small>伤害 / 击退</small></div>
+            <i></i>
+            <div class="pipeline-node"><span>04</span><strong>HURTBOX</strong><small>层级过滤</small></div>
+            <i></i>
+            <div class="pipeline-node"><span>05</span><strong>HEALTH</strong><small>受伤 / 死亡</small></div>
+            <i></i>
+            <div class="pipeline-node pipeline-node--accent"><span>06</span><strong>EVENT BUS</strong><small>UI / 音效 / 波次</small></div>
+          </div>
+
+          <div class="note-grid">
+            <article class="note-item">
+              <span class="note-number">A</span>
+              <h3>组件边界清楚</h3>
+              <p>
+                Hitbox、Hurtbox、Health、受击闪白与输入同步各自独立，玩家和敌人共享同一套命中协议，
+                减少类型判断与场景耦合。
+              </p>
+            </article>
+            <article class="note-item">
+              <span class="note-number">B</span>
+              <h3>联机交给权威端</h3>
+              <p>
+                波次时间、敌人数、击杀数与分数由房主同步；客户端提交输入并接收状态，断线后进入明确结算，
+                不把网络异常留在黑屏里。
+              </p>
+            </article>
+            <article class="note-item">
+              <span class="note-number">C</span>
+              <h3>把验证写进工程</h3>
+              <p>
+                单人冒烟测试核对玩家实例、开火、扣血、敌人数量、10 波胜利、音频池与结算界面；
+                RPG 重构版另有开场锁定、对话解锁与小镇内容测试。
+              </p>
+            </article>
+          </div>
+
+          <div class="timeline" aria-label="项目演进时间线">
+            <div class="timeline-label">PROJECT EVOLUTION</div>
+            <ol>
+              <li><time>2026.04</time><span>生存射击与波次构筑</span></li>
+              <li><time>2026.06</time><span>联机同步与组件化</span></li>
+              <li><time>2026.08</time><span>Cocos / TypeScript 街机</span></li>
+              <li><time>2026.09</time><span>RPG 架构与序章重构</span></li>
+              <li><time>2026.10</time><span>足球状态机与球的物理</span></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section-pad" id="skills" aria-labelledby="skillsTitle">
+        <div class="section-wrap">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-index">03 / CAPABILITIES</p>
+              <h2 id="skillsTitle">我能接手的，不只是“写代码”。</h2>
+            </div>
+            <p>
+              我的项目大多从文档、状态图和场景拆分开始，再做脚本、联调、测试与可执行版本。
+              下面只列出在作品里实际落地过的能力。
+            </p>
+          </div>
+
+          <div class="skill-grid">
+            <article class="skill-card">
+              <div class="skill-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 12h4M8 10v4M15 13h.01M18 11h.01" />
+                  <path d="M6 8h12a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4c-1.5 0-2.4-.7-3.2-1.5h-5.6C8.4 19.3 7.5 20 6 20a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4Z" />
+                </svg>
+              </div>
+              <h3>玩法实现</h3>
+              <p>角色控制、有限状态机、Hitbox / Hurtbox、波次与刷新、弹道与重力、背包/装备/技能/对话/商店。</p>
+              <div class="skill-tags"><span>FSM</span><span>战斗判定</span><span>数值与反馈</span></div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="5" r="2.5" /><circle cx="5" cy="18" r="2.5" /><circle cx="19" cy="18" r="2.5" />
+                  <path d="M12 7.5v4M12 11.5 6.7 16M12 11.5l5.3 4.5" />
+                </svg>
+              </div>
+              <h3>工程结构</h3>
+              <p>组件化拆分、Autoload / EventBus、资源数据、场景复用、状态工厂与可回归的冒烟测试。</p>
+              <div class="skill-tags"><span>Godot</span><span>事件总线</span><span>Smoke Test</span></div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 12h8M12 8v8" />
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                </svg>
+              </div>
+              <h3>联机与验证</h3>
+              <p>Offline / 房主 / 客户端流程、RPC 状态同步、最多 4 人、断线结算、单人与胜利流程测试。</p>
+              <div class="skill-tags"><span>ENet</span><span>RPC</span><span>断线处理</span></div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12" />
+                </svg>
+              </div>
+              <h3>工具与协作</h3>
+              <p>Godot 4.7 / GDScript、Cocos Creator 3.8 / TypeScript、Git / GitHub、Windows 与 Web 导出。</p>
+              <div class="skill-tags"><span>GDScript</span><span>TypeScript</span><span>Git</span></div>
+            </article>
+          </div>
+
+          <div class="skills-note">
+            <span>当前重点</span>
+            <p>继续补足关卡节奏、数值平衡、性能分析与可访问性；可接受笔试题、玩法拆解或小型可玩 Demo 试做。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contactTitle">
+        <div class="contact-pattern" aria-hidden="true"></div>
+        <div class="section-wrap contact-inner">
+          <div class="contact-copy">
+            <p class="section-index">04 / CONTACT</p>
+            <h2 id="contactTitle">联系我，<br />一起把下一个玩法做出来。</h2>
+            <p>
+              期望岗位：游戏策划 / 玩法程序 / QA 实习生。可立即沟通面试、作品演示或试做测试。
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-dark btn-large" href="mailto:1850275832@qq.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+              发送邮件
+            </a>
+            <button class="btn btn-outline-dark btn-large" id="copyEmail" type="button" data-email="1850275832@qq.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              复制邮箱
+            </button>
+            <a class="btn btn-outline-dark btn-large" href="https://github.com/qw45-qe" target="_blank" rel="noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.3-.4 6.8-1.6 6.8-7A5.4 5.4 0 0 0 19.3 4a5 5 0 0 0-.1-3.7s-1.2-.4-3.8 1.4a13.4 13.4 0 0 0-7 0C5.8.1 4.6.5 4.6.5A5 5 0 0 0 4.5 4a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.5 6.6 6.8 7A4.8 4.8 0 0 0 9 18v4" />
+                <path d="M9 19c-4.3 1.4-4.3-2.5-6-3" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+          <p class="contact-email">
+            <span>EMAIL</span>
+            <a href="mailto:1850275832@qq.com">1850275832@qq.com</a>
+          </p>
+          <p class="contact-fineprint">
+            作品集内 5 张项目主图均来自本机原工程实际运行画面；《像素足球》的公开教程底架已在项目说明中注明。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-inner">
+        <span>QW45-QE · GAME DEVELOPMENT PORTFOLIO</span>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </footer>
+
+    <div class="modal" id="projectModal" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" type="button" aria-label="关闭项目详情">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+        </button>
+        <div class="modal-layout">
+          <div class="modal-visual">
+            <img id="modalImage" src="" alt="" />
+            <div class="modal-gallery" id="modalGallery" aria-label="项目图片"></div>
+          </div>
+          <div class="modal-content">
+            <div class="modal-kicker">
+              <span id="modalIndex">01</span>
+              <span id="modalStatus">完整原型</span>
+            </div>
+            <h2 id="modalTitle"></h2>
+            <p class="modal-subtitle" id="modalSubtitle"></p>
+            <p class="modal-summary" id="modalSummary"></p>
+
+            <div class="modal-section">
+              <h3>我做了什么</h3>
+              <ul class="modal-list" id="modalBuilt"></ul>
+            </div>
+            <div class="modal-section">
+              <h3>验证方式</h3>
+              <ul class="modal-list modal-list--verify" id="modalVerify"></ul>
+            </div>
+            <div class="tag-row modal-tags" id="modalTags"></div>
+            <div class="modal-actions" id="modalActions"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
