@@ -26,11 +26,6 @@
       ],
       tags: ["Godot 4.7", "GDScript", "18 个核心脚本", "1,012 行", "Windows 导出", "ENet / RPC"],
       actions: [
-        {
-          href: "https://github.com/qw45-qe/qw45-qe.github.io/releases/download/v1.0/2D-Coop-Shooter-Windows.exe",
-          label: "下载 Windows 原版",
-          download: true,
-        },
         { href: "downloads/source/2D联机射击-完整源码.zip", label: "下载完整源码", download: true },
       ],
     },
